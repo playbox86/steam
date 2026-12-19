@@ -1,4 +1,4 @@
-import {TELEGRAM_USERNAME,WHATSAPP_PHONE,DISCOUNT_PER_EXTRA_ITEM_RUB} from './config.js';
+import {TELEGRAM_USERNAME,WHATSAPP_PHONE,DISCOUNT_PER_EXTRA_ITEM_RUB} from './config.js?v=47f92604be938b7c';
 
 export function rubPriceOf(item){
   const n=Number(item?.price_rub);return Number.isFinite(n)&&n>0?n:null;

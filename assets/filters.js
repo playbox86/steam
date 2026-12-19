@@ -1,5 +1,5 @@
-import {PAGE_SIZE} from './config.js';
-import {loadManifest,loadCardRange,loadFilterChunk,loadCardsForEntries} from './data-loader.js';
+import {PAGE_SIZE} from './config.js?v=47f92604be938b7c';
+import {loadManifest,loadCardRange,loadFilterChunk,loadCardsForEntries} from './data-loader.js?v=47f92604be938b7c';
 
 async function loadFilterRange(name,start,end,signal){
   const m=await loadManifest(false,signal);

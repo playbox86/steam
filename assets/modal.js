@@ -1,6 +1,6 @@
-import {getCachedCard,loadDetailShard} from './data-loader.js';
-import {dlcHtml,includedItemsHtml,mergeCurrencyGroupsForDisplay,currencyGroupHtml} from './render.js';
-import {syncCartButtons} from './cart.js';
+import {getCachedCard,loadDetailShard} from './data-loader.js?v=47f92604be938b7c';
+import {dlcHtml,includedItemsHtml,mergeCurrencyGroupsForDisplay,currencyGroupHtml} from './render.js?v=47f92604be938b7c';
+import {syncCartButtons} from './cart.js?v=47f92604be938b7c';
 
 function close(){const modal=document.getElementById('contentModal');if(!modal)return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');}
 

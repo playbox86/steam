@@ -1,4 +1,4 @@
-import {loadManifest,loadSearchBucket,loadNameBucket,loadCardsForEntries,loadNameMap} from './data-loader.js';
+import {loadManifest,loadSearchBucket,loadNameBucket,loadCardsForEntries,loadNameMap} from './data-loader.js?v=47f92604be938b7c';
 
 const RU_TO_EN_KEYS = {
   'й':'q','ц':'w','у':'e','к':'r','е':'t','н':'y','г':'u','ш':'i','щ':'o','з':'p','х':'[','ъ':']',

@@ -1,4 +1,4 @@
-import {PAGE_SIZE,RENDER_BATCH_SIZE} from './config.js';
+import {PAGE_SIZE,RENDER_BATCH_SIZE} from './config.js?v=47f92604be938b7c';
 
 let activeObserver=null;
 let renderToken=0;

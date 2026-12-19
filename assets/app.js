@@ -1,10 +1,10 @@
-import {PAGE_SIZE} from './config.js';
-import {loadManifest,loadBootstrap,loadCardsForEntries,prefetchFilterFirst,seedCards} from './data-loader.js';
-import {loadModePage} from './filters.js';
-import {searchCatalog} from './search.js';
-import {renderCardsIncremental,renderError,updatePager,updateResultCount,refreshStatsText} from './render.js';
-import {initCart,syncCartButtons} from './cart.js';
-import {initModal} from './modal.js';
+import {PAGE_SIZE} from './config.js?v=47f92604be938b7c';
+import {loadManifest,loadBootstrap,loadCardsForEntries,prefetchFilterFirst,seedCards} from './data-loader.js?v=47f92604be938b7c';
+import {loadModePage} from './filters.js?v=47f92604be938b7c';
+import {searchCatalog} from './search.js?v=47f92604be938b7c';
+import {renderCardsIncremental,renderError,updatePager,updateResultCount,refreshStatsText} from './render.js?v=47f92604be938b7c';
+import {initCart,syncCartButtons} from './cart.js?v=47f92604be938b7c';
+import {initModal} from './modal.js?v=47f92604be938b7c';
 
 const catalog=document.getElementById('catalog');
 const search=document.getElementById('search');

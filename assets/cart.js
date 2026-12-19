@@ -1,6 +1,6 @@
-import {CART_KEY} from './config.js';
-import {escapeHtml} from './render.js';
-import {cartDiscountRub,rubPriceOf,openWhatsApp,openTelegram,copyOrder} from './checkout.js';
+import {CART_KEY} from './config.js?v=47f92604be938b7c';
+import {escapeHtml} from './render.js?v=47f92604be938b7c';
+import {cartDiscountRub,rubPriceOf,openWhatsApp,openTelegram,copyOrder} from './checkout.js?v=47f92604be938b7c';
 
 let cart=[];
 function cartItemKey(item){return `${item.type}:${item.packageid||item.appid}:${item.region}`;}
