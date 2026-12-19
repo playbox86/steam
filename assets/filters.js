@@ -1,5 +1,5 @@
 import {PAGE_SIZE} from './config.js';
-import {loadManifest,loadCardRange,loadFilterChunk} from './data-loader.js';
+import {loadManifest,loadCardRange,loadFilterChunk,loadCardsForEntries} from './data-loader.js';
 
 async function loadFilterRange(name,start,end,signal){
   const m=await loadManifest(false,signal);
@@ -11,7 +11,8 @@ async function loadFilterRange(name,start,end,signal){
   const chunks=await Promise.all(ids.map(i=>loadFilterChunk(name,i,signal)));
   const merged=[];for(const rows of chunks)merged.push(...rows);
   const offset=start-first*size;
-  return merged.slice(offset,offset+(end-start));
+  const entries=merged.slice(offset,offset+(end-start));
+  return loadCardsForEntries(entries,signal);
 }
 
 export async function loadModePage(mode,page,sortAsc=true,signal){

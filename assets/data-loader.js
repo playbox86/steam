@@ -148,7 +148,13 @@ export async function loadFilterChunk(name,chunkId,signal){
   const path=info?.files?.[Number(chunkId)];
   if(!path) return [];
   const promise=fetchBuildPayload(path,{signal}).then(p=>{
-    const rows=p.rows||[]; seedCards(rows); return rows;
+    const rows=p.rows||[];
+    // New format: compact [appid, card_shard] references.
+    if(p?.format==='card_refs_v1'||info?.format==='card_refs_v1') return rows;
+    // Backward compatibility with older builds that stored full cards here.
+    seedCards(rows);
+    return rows.map(card=>[Number(card?.appid),Number(card?._card_shard||0)])
+      .filter(row=>Number.isFinite(row[0])&&row[0]>0);
   }).catch(err=>{filterCache.delete(key);throw err;});
   filterCache.set(key,promise); return promise;
 }
